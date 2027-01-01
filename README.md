@@ -11,7 +11,7 @@ BOT_TOKEN=8805721175:AAFwEggTiU7y8xFfIt6r0APnv0I8zXQ8ABQ
 
 LOGGER_ID=-1005622240838
 
-MONGO_URI=
+MONGO_URI=mongodb+srv://patelgyts_db_user:Test %4012345@patel.hf7pz9s.mongodb.net/patel?appName= Coldi
 
 OWNER_ID=8793851069
 
